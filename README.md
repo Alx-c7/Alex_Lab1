@@ -4,9 +4,11 @@
 This is a simple C++ console application created for Git Lab 1.
 
 ## What I Learned 
-- How to create a Git resitory in Visual Studio
+- How to create a Git repository in Visual Studio
 - How to commit and push changes
 - How to collaborate using GitHub
+
+## Changes Made by Alex: Added a feature greeting
 
 ## Team Members 
 - Alex
